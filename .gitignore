@@ -1,0 +1,14 @@
+node_modules/
+dist/
+public/mediapipe/wasm/
+.test/
+*.log
+.DS_Store
+.env*
+*.dpapi
+*.pem
+*.key
+*.zip
+*.tar
+*.local
+coverage/
